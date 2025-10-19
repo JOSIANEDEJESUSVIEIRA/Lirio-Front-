@@ -1,0 +1,19 @@
+{
+    "aside_Lirio_do_Vale":"Lírio do Vale",
+   "aside_Venda_Rapida":"Venda Rápida",
+   "aside_Cadastrar_produtos":"Cadastrar produtos",
+   "lista":"Lista",
+   "Descricao":"Descrição",
+   "N_Serie":"N°.Série",
+   "nome":"Nome",
+   "qty":"Quantidade",
+   "departamento":"Departamento",
+   "preco":"Preço",
+   "finalizar":"Finalizar",
+   "finalizado":"Finalizado",
+   "erro_cadastro":"Erro ao cadastar",
+   "cadastrado":"Cadastrado com sucesso!",
+   "T_vendido":"Total vendido",
+   "data_ultima_venda":"Data última venda",
+   "Historico_de_Vendas":"Historico de Vendas"
+}
